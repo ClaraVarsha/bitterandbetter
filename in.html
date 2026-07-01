@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bitter & Better</title>
+
+  <!-- Shared stylesheet for the whole cafe website. -->
+  <link rel="stylesheet" href="sty.css">
+</head>
+
+<body>
+
+  <!-- HEADER: fixed navigation shared across pages. -->
+  <header class="site-header">
+
+    <div class="brand">
+      <div class="brand-mark">B&B</div>
+      <span>Bitter & Better</span>
+    </div>
+
+    <nav class="main-nav">
+      <a href="in.html">HOME</a>
+      <a href="in.html#about">ABOUT</a>
+      <a href="in.html#categories">MENU</a>
+      <a href="coffee.html">COFFEE</a>
+      <a href="tea.html">TEA</a>
+      <a href="non-coffee.html">NON COFFEE</a>
+      <a href="cakes.html">CAKES</a>
+      <a href="snacks.html">SNACKS</a>
+      <a href="purchase.html">PURCHASE</a>
+      <a href="order-tracker.html">TRACK ORDER</a>
+      <a href="in.html#contact">CONTACT</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="icon-button" href="search.html" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m16.5 16.5 4 4"></path>
+        </svg>
+      </a>
+      <a class="icon-button" href="wish.html" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.8 4.6c-1.6-1.6-4.2-1.5-5.7.2L12 8l-3.1-3.2C7.4 3.1 4.8 3 3.2 4.6c-1.7 1.7-1.6 4.5.1 6.2L12 19.5l8.7-8.7c1.7-1.7 1.8-4.5.1-6.2Z"></path>
+        </svg>
+      </a>
+      <a class="icon-button" href="user.html" aria-label="Account">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M4.5 20c1.4-4 4-6 7.5-6s6.1 2 7.5 6"></path>
+        </svg>
+      </a>
+
+      <a class="icon-button" href="cart.html" aria-label="Cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 1.9-1.4L21 8H6"></path>
+          <circle cx="10" cy="20" r="1.4"></circle>
+          <circle cx="17" cy="20" r="1.4"></circle>
+        </svg>
+        <span class="count-badge">0</span>
+      </a>
+    </div>
+  </header>
+
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+
+    <!-- VIDEO -->
+    <video autoplay loop muted playsinline class="back-video">
+      <source src="vid/WhatsApp Video 2026-05-07 at 9.50.59 PM.mp4" type="video/mp4">
+    </video>
+
+    <!-- DARK OVERLAY -->
+    <div class="overlay"></div>
+
+    <!-- HERO CONTENT -->
+    <div class="content">
+      <span class="hero-kicker">Fresh Brews. Soft Bakes. Easy Orders.</span>
+      <h1>Bitter & Better</h1>
+      <p>Cozy cafe favorites delivered with warm service, rich coffee, and simple online ordering.</p>
+      <div class="hero-actions">
+        <a href="#best-sellers">Best Sellers</a>
+        <a class="hero-secondary" href="purchase.html">Order Now</a>
+      </div>
+
+      <div class="hero-stats" aria-label="Cafe quick highlights">
+        <div>
+          <strong>53</strong>
+          <span>Menu Picks</span>
+        </div>
+        <div>
+          <strong>8 AM</strong>
+          <span>Daily Opening</span>
+        </div>
+        <div>
+          <strong>Fresh</strong>
+          <span>Made Daily</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- BEST SELLERS SECTION -->
+  <section class="best-sellers" id="best-sellers" aria-labelledby="bestSellersTitle">
+    <div class="section-heading split-heading">
+      <div>
+        <span class="eyebrow">Cafe Favorites</span>
+        <h2 id="bestSellersTitle">Best Sellers</h2>
+      </div>
+      <a class="section-link" href="#categories">View Full Menu</a>
+    </div>
+
+    <div class="featured-grid">
+      <article class="featured-card">
+        <img src="images/Cappuccino.jpg" alt="Cappuccino with foam art">
+        <div>
+          <span class="featured-tag">Hot Coffee</span>
+          <h3>Cappuccino</h3>
+          <p>Espresso, steamed milk, and a soft foam finish.</p>
+          <strong>&#8377;100</strong>
+        </div>
+      </article>
+
+      <article class="featured-card">
+        <img src="images/Caramel Iced Coffee.jpg" alt="Caramel iced coffee">
+        <div>
+          <span class="featured-tag">Cold Pick</span>
+          <h3>Caramel Iced Coffee</h3>
+          <p>Cold coffee with caramel sweetness and a smooth finish.</p>
+          <strong>&#8377;120</strong>
+        </div>
+      </article>
+
+      <article class="featured-card">
+        <img src="images/redvelvet cake.jpg" alt="Red velvet cake slice">
+        <div>
+          <span class="featured-tag">Sweet Bite</span>
+          <h3>Red Velvet Cake</h3>
+          <p>Soft red velvet cake with cream cheese frosting.</p>
+          <strong>&#8377;120</strong>
+        </div>
+      </article>
+    </div>
+  </section>
+
+
+  <!-- DELIVERY FEATURE -->
+  <section class="delivery-feature" aria-labelledby="deliveryTitle">
+    <div class="delivery-feature-inner">
+      <div class="delivery-copy">
+      <span class="eyebrow">Delivery Ready</span>
+        <h2 id="deliveryTitle">From Craving to Checkout</h2>
+        <p>Pick your favorites, confirm delivery details, and track your order from the cafe to your table.</p>
+      <a class="primary-button" href="purchase.html">Start Checkout</a>
+      </div>
+
+      <div class="delivery-steps" aria-label="Ordering steps">
+        <div>
+          <strong>01</strong>
+          <span>Choose cafe favorites</span>
+        </div>
+        <div>
+          <strong>02</strong>
+          <span>Add delivery details</span>
+        </div>
+        <div>
+          <strong>03</strong>
+          <span>Track every step</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ABOUT SECTION -->
+  <section class="about-section" id="about" aria-labelledby="aboutTitle">
+    <div class="about-content">
+      <div class="about-copy">
+        <span class="eyebrow">About Us</span>
+        <h2 id="aboutTitle">A Cozy Cafe Made for Better Breaks</h2>
+        <p>Bitter & Better is a warm neighborhood cafe built around fresh brews, soft bakes, quick snacks, and easy online ordering. Every menu page is arranged so customers can browse, add favorites, place an order, and track it without confusion.</p>
+        <p>From espresso and tea to cakes, milkshakes, sandwiches, and waffles, the cafe keeps the experience simple: choose what you love, share the right delivery details, and enjoy your order fresh.</p>
+      </div>
+    </div>
+
+    <div class="about-highlights" aria-label="Cafe highlights">
+      <div>
+        <strong>Fresh Daily</strong>
+        <span>Coffee, tea, cakes, and snacks prepared with care.</span>
+      </div>
+
+      <div>
+        <strong>Easy Ordering</strong>
+        <span>Register, add to cart, checkout, and track your order.</span>
+      </div>
+
+      <div>
+        <strong>Friendly Service</strong>
+        <span>Contact details and delivery information kept clear.</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CATEGORY SECTION -->
+  <section class="category-links" id="categories" aria-labelledby="categoryLinksTitle">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">Cafe Menu</span>
+        <h2 id="categoryLinksTitle">Choose Your Craving</h2>
+      </div>
+    </div>
+
+    <div class="category-grid">
+
+      <a class="category-card" href="coffee.html">
+        <video autoplay loop muted playsinline class="category-video">
+          <source src="vid/coffee.mp4" type="video/mp4">
+        </video>
+        <span>Coffee</span>
+        <p>Espresso, iced coffee, cappuccino, and lattes.</p>
+      </a>
+
+      <a class="category-card" href="tea.html">
+        <video autoplay loop muted playsinline class="category-video">
+          <source src="vid/tea.mp4" type="video/mp4">
+        </video>
+        <span>Tea</span>
+        <p>Black, green, milk, mint, jasmine, lemon, mango, and peach tea.</p>
+      </a>
+
+      <a class="category-card" href="non-coffee.html">
+        <video autoplay loop muted playsinline class="category-video">
+          <source src="vid/non coffee.mp4" type="video/mp4">
+        </video>
+        <span>Non Coffee</span>
+        <p>Juices, lemonade, milkshakes, hot chocolate, and matcha.</p>
+      </a>
+
+      <a class="category-card" href="cakes.html">
+        <video autoplay loop muted playsinline class="category-video">
+          <source src="vid/cake.mp4" type="video/mp4">
+        </video>
+        <span>Cakes</span>
+        <p>Cakes, cupcakes, brownies, pie, fudge, and cheesecake.</p>
+      </a>
+
+      <a class="category-card" href="snacks.html">
+        <video autoplay loop muted playsinline class="category-video">
+          <source src="vid/snacks.mp4" type="video/mp4">
+        </video>
+        <span>Snacks</span>
+        <p>Waffles, rolls, breads, pancakes, muffins, and savory bites.</p>
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section" id="contact" aria-labelledby="contactTitle">
+    <div class="contact-content">
+      <div>
+        <span class="eyebrow">Visit Us</span>
+        <h2 id="contactTitle">Contact Bitter & Better</h2>
+        <p>Fresh coffee, sweet bakes, and friendly service every day.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Address</h3>
+          <p>MG Road, Cafe Street, Bengaluru, Karnataka</p>
+        </div>
+
+        <div class="contact-card">
+          <h3>Phone</h3>
+          <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+        </div>
+
+        <div class="contact-card">
+          <h3>Email</h3>
+          <p><a href="mailto:hello@bitterbetter.cafe">hello@bitterbetter.cafe</a></p>
+        </div>
+
+        <div class="contact-card">
+          <h3>Hours</h3>
+          <p>Monday to Sunday, 8:00 AM - 10:00 PM</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main JavaScript connects cart, wishlist, account, payment, search, and tracker features. -->
+  <script src="menu-actions.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,11 @@
+{
+  "name": "bitter-and-better-cafe",
+  "version": "1.0.0",
+  "description": "Bitter & Better cafe website with a Node.js JSON backend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "smoke": "node smoke-test.js",
+    "test": "node smoke-test.js"
+  }
+}

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Non Coffee Menu - Bitter & Better</title>
+  <!-- Shared stylesheet for the whole cafe website. -->
+  <link rel="stylesheet" href="sty.css">
+</head>
+<body>
+
+  <!-- HEADER: fixed navigation shared across pages. -->
+  <header class="site-header">
+
+    <div class="brand">
+      <div class="brand-mark">B&B</div>
+      <span>Bitter & Better</span>
+    </div>
+
+    <nav class="main-nav">
+      <a href="in.html">HOME</a>
+      <a href="in.html#about">ABOUT</a>
+      <a href="in.html#categories">MENU</a>
+      <a href="coffee.html">COFFEE</a>
+      <a href="tea.html">TEA</a>
+      <a href="non-coffee.html">NON COFFEE</a>
+      <a href="cakes.html">CAKES</a>
+      <a href="snacks.html">SNACKS</a>
+      <a href="purchase.html">PURCHASE</a>
+      <a href="order-tracker.html">TRACK ORDER</a>
+      <a href="in.html#contact">CONTACT</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="icon-button" href="search.html" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m16.5 16.5 4 4"></path>
+        </svg>
+      </a>
+      <a class="icon-button" href="wish.html" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.8 4.6c-1.6-1.6-4.2-1.5-5.7.2L12 8l-3.1-3.2C7.4 3.1 4.8 3 3.2 4.6c-1.7 1.7-1.6 4.5.1 6.2L12 19.5l8.7-8.7c1.7-1.7 1.8-4.5.1-6.2Z"></path>
+        </svg>
+      </a>
+      <a class="icon-button" href="user.html" aria-label="Account">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M4.5 20c1.4-4 4-6 7.5-6s6.1 2 7.5 6"></path>
+        </svg>
+      </a>
+
+      <a class="icon-button" href="cart.html" aria-label="Cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 1.9-1.4L21 8H6"></path>
+          <circle cx="10" cy="20" r="1.4"></circle>
+          <circle cx="17" cy="20" r="1.4"></circle>
+        </svg>
+        <span class="count-badge">0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- NON COFFEE PAGE -->
+  <main class="menu-page">
+
+    <section class="menu-hero non-coffee-hero">
+      <video autoplay loop muted playsinline class="menu-hero-video">
+        <source src="vid/non coffee.mp4" type="video/mp4">
+      </video>
+      <div class="menu-hero-shade"></div>
+      <div class="menu-hero-content">
+        <span class="eyebrow">Cafe Menu</span>
+        <h1>Non Coffee</h1>
+        <p>Refreshing drinks without coffee.</p>
+      </div>
+    </section>
+
+    <section class="menu-list">
+      <h2>Cold Drinks</h2>
+
+      <div class="menu-grid">
+        <div class="menu-item">
+          <img src="images/orange juice.jpg" alt="Orange Juice">
+          <h3>Orange Juice</h3>
+          <p>Fresh orange juice served chilled.</p>
+          <span>&#8377;70</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/lemonade.jpg" alt="Lemonade">
+          <h3>Lemonade</h3>
+          <p>Fresh lemon drink with ice.</p>
+          <span>&#8377;50</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/mango juice.jpg" alt="Mango Juice">
+          <h3>Mango Juice</h3>
+          <p>Sweet mango juice served cold.</p>
+          <span>&#8377;80</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/strawberry milkshake.jpg" alt="Strawberry Milkshake">
+          <h3>Strawberry Milkshake</h3>
+          <p>Creamy strawberry milkshake.</p>
+          <span>&#8377;110</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/vanilla milkshake.jpg" alt="Vanilla Milkshake">
+          <h3>Vanilla Milkshake</h3>
+          <p>Classic vanilla milkshake.</p>
+          <span>&#8377;100</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/chocolate milkshake.jpg" alt="Chocolate Milkshake">
+          <h3>Chocolate Milkshake</h3>
+          <p>Rich chocolate milkshake.</p>
+          <span>&#8377;120</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-list">
+      <h2>Warm Drinks</h2>
+
+      <div class="menu-grid">
+        <div class="menu-item">
+          <img src="images/hot chocolate.jpg" alt="Hot Chocolate">
+          <h3>Hot Chocolate</h3>
+          <p>Warm chocolate drink with milk.</p>
+          <span>&#8377;90</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/macha latte.jpg" alt="Matcha Latte">
+          <h3>Matcha Latte</h3>
+          <p>Matcha green tea with steamed milk.</p>
+          <span>&#8377;110</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/golden milk.jpg" alt="Golden Milk">
+          <h3>Golden Milk</h3>
+          <p>Warm milk with turmeric and spices.</p>
+          <span>&#8377;80</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Main JavaScript connects cart, wishlist, account, payment, search, and tracker features. -->
+  <script src="menu-actions.js"></script>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Net Banking - Bitter & Better</title>
+  <!-- Shared stylesheet for the whole cafe website. -->
+  <link rel="stylesheet" href="sty.css">
+</head>
+<body>
+  <!-- HEADER: fixed navigation shared across pages. -->
+  <header class="site-header">
+
+    <div class="brand">
+      <div class="brand-mark">B&B</div>
+      <span>Bitter & Better</span>
+    </div>
+
+    <nav class="main-nav">
+      <a href="in.html">HOME</a>
+      <a href="in.html#about">ABOUT</a>
+      <a href="in.html#categories">MENU</a>
+      <a href="coffee.html">COFFEE</a>
+      <a href="tea.html">TEA</a>
+      <a href="non-coffee.html">NON COFFEE</a>
+      <a href="cakes.html">CAKES</a>
+      <a href="snacks.html">SNACKS</a>
+      <a href="purchase.html">PURCHASE</a>
+      <a href="order-tracker.html">TRACK ORDER</a>
+      <a href="in.html#contact">CONTACT</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="icon-button" href="search.html" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m16.5 16.5 4 4"></path>
+        </svg>
+      </a>
+      <a class="icon-button" href="wish.html" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.8 4.6c-1.6-1.6-4.2-1.5-5.7.2L12 8l-3.1-3.2C7.4 3.1 4.8 3 3.2 4.6c-1.7 1.7-1.6 4.5.1 6.2L12 19.5l8.7-8.7c1.7-1.7 1.8-4.5.1-6.2Z"></path>
+        </svg>
+      </a>
+      <a class="icon-button" href="user.html" aria-label="Account">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M4.5 20c1.4-4 4-6 7.5-6s6.1 2 7.5 6"></path>
+        </svg>
+      </a>
+
+      <a class="icon-button" href="cart.html" aria-label="Cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 1.9-1.4L21 8H6"></path>
+          <circle cx="10" cy="20" r="1.4"></circle>
+          <circle cx="17" cy="20" r="1.4"></circle>
+        </svg>
+        <span class="count-badge">0</span>
+      </a>
+    </div>
+  </header>
+  <main class="simple-page purchase-background">
+    <section class="simple-panel account-narrow">
+      <span class="eyebrow">Payment</span>
+      <h1>Net Banking</h1>
+      <p>Select your bank and enter your banking details.</p>
+
+      <form class="purchase-box" action="order-accepted.html">
+        <label for="bank-name">Bank</label>
+        <select id="bank-name" required>
+          <option>State Bank of India</option>
+          <option>HDFC Bank</option>
+          <option>ICICI Bank</option>
+          <option>Axis Bank</option>
+          <option>Kotak Mahindra Bank</option>
+          <option>Punjab National Bank</option>
+        </select>
+
+        <label for="customer-id">Customer ID</label>
+        <input id="customer-id" type="text" placeholder="Enter customer ID" required>
+
+        <button type="submit" class="primary-button">Place Order</button>
+      </form>
+    </section>
+  </main>
+  <!-- Main JavaScript connects cart, wishlist, account, payment, search, and tracker features. -->
+  <script src="menu-actions.js"></script>
+</body>
+</html>

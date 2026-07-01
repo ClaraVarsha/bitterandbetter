@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Menu - Bitter & Better</title>
+  <!-- Shared stylesheet for the whole cafe website. -->
+  <link rel="stylesheet" href="sty.css">
+</head>
+<body>
+
+  <!-- HEADER: fixed navigation shared across pages. -->
+  <header class="site-header">
+
+    <div class="brand">
+      <div class="brand-mark">B&B</div>
+      <span>Bitter & Better</span>
+    </div>
+
+    <nav class="main-nav">
+      <a href="in.html">HOME</a>
+      <a href="in.html#about">ABOUT</a>
+      <a href="in.html#categories">MENU</a>
+      <a href="coffee.html">COFFEE</a>
+      <a href="tea.html">TEA</a>
+      <a href="non-coffee.html">NON COFFEE</a>
+      <a href="cakes.html">CAKES</a>
+      <a href="snacks.html">SNACKS</a>
+      <a href="purchase.html">PURCHASE</a>
+      <a href="order-tracker.html">TRACK ORDER</a>
+      <a href="in.html#contact">CONTACT</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="icon-button" href="search.html" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m16.5 16.5 4 4"></path>
+        </svg>
+      </a>
+      <a class="icon-button" href="wish.html" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.8 4.6c-1.6-1.6-4.2-1.5-5.7.2L12 8l-3.1-3.2C7.4 3.1 4.8 3 3.2 4.6c-1.7 1.7-1.6 4.5.1 6.2L12 19.5l8.7-8.7c1.7-1.7 1.8-4.5.1-6.2Z"></path>
+        </svg>
+      </a>
+      <a class="icon-button" href="user.html" aria-label="Account">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M4.5 20c1.4-4 4-6 7.5-6s6.1 2 7.5 6"></path>
+        </svg>
+      </a>
+
+      <a class="icon-button" href="cart.html" aria-label="Cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 1.9-1.4L21 8H6"></path>
+          <circle cx="10" cy="20" r="1.4"></circle>
+          <circle cx="17" cy="20" r="1.4"></circle>
+        </svg>
+        <span class="count-badge">0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- COFFEE PAGE -->
+  <main class="menu-page">
+
+    <section class="menu-hero coffee-hero">
+      <video autoplay loop muted playsinline class="menu-hero-video">
+        <source src="vid/coffee.mp4" type="video/mp4">
+      </video>
+      <div class="menu-hero-shade"></div>
+      <div class="menu-hero-content">
+        <span class="eyebrow">Cafe Menu</span>
+        <h1>Coffee</h1>
+        <p>Freshly brewed hot and cold coffee choices.</p>
+      </div>
+    </section>
+
+    <section class="menu-list">
+      <h2>Hot Coffee</h2>
+
+      <div class="menu-grid">
+        <div class="menu-item">
+          <img src="images/espresso.jpg" alt="Espresso">
+          <h3>Espresso</h3>
+          <p>Strong single shot coffee.</p>
+          <span>&#8377;60</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/double espresso.jpg" alt="Double Espresso">
+          <h3>Double Espresso</h3>
+          <p>Two rich espresso shots.</p>
+          <span>&#8377;80</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/Americano.jpg" alt="Americano">
+          <h3>Americano</h3>
+          <p>Espresso mixed with hot water.</p>
+          <span>&#8377;80</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/Cappuccino.jpg" alt="Cappuccino">
+          <h3>Cappuccino</h3>
+          <p>Espresso with steamed milk and foam.</p>
+          <span>&#8377;100</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/latte.jpg" alt="Latte">
+          <h3>Latte</h3>
+          <p>Smooth espresso with steamed milk.</p>
+          <span>&#8377;110</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/Mocha.jpg" alt="Mocha">
+          <h3>Mocha</h3>
+          <p>Chocolate, espresso, and steamed milk.</p>
+          <span>&#8377;120</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/Macchiato.jpg" alt="Macchiato">
+          <h3>Macchiato</h3>
+          <p>Espresso topped with milk foam.</p>
+          <span>&#8377;100</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/flat white.jpg" alt="Flat White">
+          <h3>Flat White</h3>
+          <p>Espresso with silky microfoam milk.</p>
+          <span>&#8377;110</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-list">
+      <h2>Cold Coffee</h2>
+
+      <div class="menu-grid">
+        <div class="menu-item">
+          <img src="images/iced coffee.jpg" alt="Iced Coffee">
+          <h3>Iced Coffee</h3>
+          <p>Chilled coffee served over ice.</p>
+          <span>&#8377;90</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/iced latte.jpg" alt="Iced Latte">
+          <h3>Iced Latte</h3>
+          <p>Espresso, cold milk, and ice.</p>
+          <span>&#8377;110</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/iced mocha.jpg" alt="Iced Mocha">
+          <h3>Iced Mocha</h3>
+          <p>Chocolate coffee served cold.</p>
+          <span>&#8377;120</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/coffee brew.jpg" alt="Cold Brew">
+          <h3>Cold Brew</h3>
+          <p>Slow brewed coffee with a smooth taste.</p>
+          <span>&#8377;120</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/Frappuccino.jpg" alt="Frappuccino">
+          <h3>Frappuccino</h3>
+          <p>Blended cold coffee with cream.</p>
+          <span>&#8377;140</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/Caramel Iced Coffee.jpg" alt="Caramel Iced Coffee">
+          <h3>Caramel Iced Coffee</h3>
+          <p>Iced coffee with caramel syrup.</p>
+          <span>&#8377;120</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Main JavaScript connects cart, wishlist, account, payment, search, and tracker features. -->
+  <script src="menu-actions.js"></script>
+</body>
+</html>
+
+
+
+

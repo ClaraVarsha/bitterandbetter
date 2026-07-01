@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snacks Menu - Bitter & Better</title>
+  <!-- Shared stylesheet for the whole cafe website. -->
+  <link rel="stylesheet" href="sty.css">
+</head>
+<body>
+
+  <!-- HEADER: fixed navigation shared across pages. -->
+  <header class="site-header">
+
+    <div class="brand">
+      <div class="brand-mark">B&B</div>
+      <span>Bitter & Better</span>
+    </div>
+
+    <nav class="main-nav">
+      <a href="in.html">HOME</a>
+      <a href="in.html#about">ABOUT</a>
+      <a href="in.html#categories">MENU</a>
+      <a href="coffee.html">COFFEE</a>
+      <a href="tea.html">TEA</a>
+      <a href="non-coffee.html">NON COFFEE</a>
+      <a href="cakes.html">CAKES</a>
+      <a href="snacks.html">SNACKS</a>
+      <a href="purchase.html">PURCHASE</a>
+      <a href="order-tracker.html">TRACK ORDER</a>
+      <a href="in.html#contact">CONTACT</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="icon-button" href="search.html" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m16.5 16.5 4 4"></path>
+        </svg>
+      </a>
+      <a class="icon-button" href="wish.html" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.8 4.6c-1.6-1.6-4.2-1.5-5.7.2L12 8l-3.1-3.2C7.4 3.1 4.8 3 3.2 4.6c-1.7 1.7-1.6 4.5.1 6.2L12 19.5l8.7-8.7c1.7-1.7 1.8-4.5.1-6.2Z"></path>
+        </svg>
+      </a>
+      <a class="icon-button" href="user.html" aria-label="Account">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M4.5 20c1.4-4 4-6 7.5-6s6.1 2 7.5 6"></path>
+        </svg>
+      </a>
+
+      <a class="icon-button" href="cart.html" aria-label="Cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 1.9-1.4L21 8H6"></path>
+          <circle cx="10" cy="20" r="1.4"></circle>
+          <circle cx="17" cy="20" r="1.4"></circle>
+        </svg>
+        <span class="count-badge">0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- SNACKS PAGE -->
+  <main class="menu-page">
+
+    <section class="menu-hero snacks-hero">
+      <video autoplay loop muted playsinline class="menu-hero-video">
+        <source src="vid/snacks.mp4" type="video/mp4">
+      </video>
+      <div class="menu-hero-shade"></div>
+      <div class="menu-hero-content">
+        <span class="eyebrow">Cafe Menu</span>
+        <h1>Snacks</h1>
+        <p>Fresh bites to enjoy with your drink.</p>
+      </div>
+    </section>
+
+    <section class="menu-list">
+      <h2>Sweet Snacks</h2>
+
+      <div class="menu-grid">
+        <div class="menu-item">
+          <img src="images/waffles.jpg" alt="Waffles">
+          <h3>Waffles</h3>
+          <p>Golden waffles with syrup.</p>
+          <span>&#8377;100</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/pancakes.jpg" alt="Pancakes">
+          <h3>Pancakes</h3>
+          <p>Soft pancakes with butter and syrup.</p>
+          <span>&#8377;100</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/muffin.jpg" alt="Muffin">
+          <h3>Muffin</h3>
+          <p>Fresh baked muffin.</p>
+          <span>&#8377;50</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/croissant.jpg" alt="Croissant">
+          <h3>Croissant</h3>
+          <p>Flaky butter croissant.</p>
+          <span>&#8377;70</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-list">
+      <h2>Savory Snacks</h2>
+
+      <div class="menu-grid">
+        <div class="menu-item">
+          <img src="images/chicken sandwich.jpg" alt="Chicken Sandwich">
+          <h3>Chicken Sandwich</h3>
+          <p>Chicken sandwich with lettuce and sauce.</p>
+          <span>&#8377;120</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/veg sandwich.jpg" alt="Veg Sandwich">
+          <h3>Veg Sandwich</h3>
+          <p>Vegetable sandwich with cheese.</p>
+          <span>&#8377;80</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/garlic bread.jpg" alt="Garlic Bread">
+          <h3>Garlic Bread</h3>
+          <p>Toasted bread with garlic butter.</p>
+          <span>&#8377;60</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/cheese roll.jpg" alt="Cheese Roll">
+          <h3>Cheese Roll</h3>
+          <p>Warm roll filled with cheese.</p>
+          <span>&#8377;70</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/french fries.jpg" alt="French Fries">
+          <h3>French Fries</h3>
+          <p>Crispy fries served hot.</p>
+          <span>&#8377;60</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/nachos.jpg" alt="Nachos">
+          <h3>Nachos</h3>
+          <p>Corn chips with cheese and salsa.</p>
+          <span>&#8377;90</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Main JavaScript connects cart, wishlist, account, payment, search, and tracker features. -->
+  <script src="menu-actions.js"></script>
+</body>
+</html>
+
+
+
+
